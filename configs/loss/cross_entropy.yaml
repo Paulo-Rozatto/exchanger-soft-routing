@@ -1,0 +1,6 @@
+_target_: torch.nn.CrossEntropyLoss
+
+weight: null
+ignore_index: ${dataset.ignore_index}
+reduction: mean
+label_smoothing: 0.0

@@ -1,0 +1,31 @@
+# @package _global_
+name: semseg
+
+defaults:
+  - /model: segmentor
+  - /scheduler: warmuppolylr
+  - /dataset: pastis
+  - /loss: cross_entropy
+  - /metrics: semseg_metrics
+  - /optimizer: adamw
+
+train:
+  epochs: 20
+  batch_size: 1
+  num_workers: 8
+  crop_size: 128
+  init_from_checkpoint: null
+  resume_from_checkpoint: null
+  strict_loading: False
+
+val:
+  batch_size: 1
+  num_workers: 8
+  crop_size: 128
+
+test:
+  batch_size: 1
+  num_workers: 8
+  crop_size: 128
+  checkpoint: checkpoints/best_renamed.pth
+  strict_loading: True

@@ -1,0 +1,16 @@
+_target_: exchangerexpert.data.pastis.PASTIS
+
+path: /home/usuario/datasets/PASTIS
+fold: ${fold}
+mode: ${mode}
+reference_date: '2018-09-01'
+crop_size: 32
+z_norm: True
+ignore_index: -1
+temp_drop_rate: 0.3
+
+
+# Dataset info
+channels: 10
+num_classes: 19
+collate_fn: exchangerexpert.utils.collate.collate_pastis

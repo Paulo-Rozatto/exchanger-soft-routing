@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=80.9.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ExchangerExpert"
+version = "0.1.0"
+description = "SITS semantic segmentation"
+authors = [
+    {name = "Paulo Rozatto", email = "rozatto.paulo.victor@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "torch>=2.7.1",
+    "torchvision>=0.22.1",
+    "pandas>=2.3.1",
+    "geopandas>=1.1.1",
+    "matplotlib>=3.10.5"
+]
+
+[project.scripts]
+exex-train = "exchangerexpert.train:main"

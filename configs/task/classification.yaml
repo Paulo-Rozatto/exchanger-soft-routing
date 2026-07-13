@@ -1,0 +1,38 @@
+# @package _global_
+name: classification
+
+defaults:
+  - /model: classifier
+  - /scheduler: warmupmultisteplr
+  - /dataset: pastis_pixelset
+  - /loss: cross_entropy
+  - /metrics: classification_metrics
+  - /optimizer: adamw
+
+# model:
+  # temporal_encoder:
+    # num_token_list: [8, 8]
+    # qkv_bias: False
+    # mixer_channel_expansion: 4.0
+
+# optimizer:
+  # lr: 0.0002
+
+train:
+  epochs: 50
+  batch_size: 128
+  num_workers: 8
+  crop_size: 32
+  init_from_checkpoint: null
+  resume_from_checkpoint: null
+  strict_loading: False
+
+val:
+  batch_size: 128
+  num_workers: 8
+  crop_size: 32
+
+test:
+  batch_size: 128
+  num_workers: 8
+  crop_size: 32

@@ -1,0 +1,3 @@
+_target_: exchangerexpert.metrics.classfication_metrics.ClassificationMetrics
+num_classes: ${dataset.num_classes} 
+ignore_index: ${dataset.ignore_index}

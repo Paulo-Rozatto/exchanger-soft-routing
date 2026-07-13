@@ -1,0 +1,15 @@
+_target_: exchangerexpert.data.mtlcc.MTLCC
+
+path: /home/usuario/datasets/mtlcc/240pkl
+mode: ${mode}
+
+crop_size: 24
+
+z_norm: True
+ignore_index: -1
+
+temp_drop_rate: [0.2, 0.4]
+
+channels: 10        # x10 + upsampled x20 = 10 S2 bands
+num_classes: 17     # after remapping (0–16)
+collate_fn: exchangerexpert.utils.collate.collate_pastis

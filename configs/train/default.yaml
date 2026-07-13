@@ -1,0 +1,3 @@
+batch_size: 4
+crop_size: 32
+fold: 0

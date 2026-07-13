@@ -1,0 +1,22 @@
+defaults:
+  - _self_
+  - task: semseg
+
+run_name: "unamed_run"
+
+seed: 42
+fold: 1
+mode: train
+
+cudnn:
+  deterministic: True
+  benchmark: True
+
+log:
+  interval: 5
+
+hydra:
+  job:
+    name: ${name}_${mode}
+  run:
+    dir: outputs/${run_name}/fold_${fold}/${now:%Y-%m-%d-%H-%M-%S}/

@@ -1,0 +1,14 @@
+_target_: exchangerexpert.models.classifier.Classifier
+defaults:
+  - positional_encoding: temporal
+  - temporal_encoder: exchanger_expert
+  - _self_
+
+temp_out_dim: 128
+num_classes: ${dataset.num_classes}
+proj_hid_nlayers: 2
+proj_hid_dim: 256
+proj_norm_type: batchnorm
+proj_act_type: gelu
+proj_bot_dim: 64
+tau: 0.1

@@ -1,0 +1,6 @@
+_target_: exchangerexpert.losses.focal_loss.FocalCELoss
+
+gamma: 2.0
+size_average: true
+ignore_index: ${dataset.ignore_index}
+weight: null

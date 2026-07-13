@@ -1,0 +1,13 @@
+_target_: exchangerexpert.models.spatial_encoders.unet.UNet
+in_channels: 128
+base_channels: 64
+num_stages: 4
+strides: [1, 1, 1, 1]
+enc_num_convs: [2, 2, 2, 2]
+dec_num_convs: [2, 2, 2]
+downsamples: [true, true, true]
+enc_dilations: [1, 1, 1, 1]
+dec_dilations: [1, 1, 1]
+norm_type: bn
+act_type: gelu
+upsample_type: interp

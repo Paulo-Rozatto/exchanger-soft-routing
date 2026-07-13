@@ -1,0 +1,6 @@
+_target_: exchangerexpert.models.positional_encoding.TemporalPositionalEncoding
+pos_enc_type: 'default'
+d_model: 128
+t: 1000
+with_gdd_pos: False
+max_len: 1000

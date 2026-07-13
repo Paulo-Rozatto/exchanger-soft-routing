@@ -1,0 +1,11 @@
+defaults:
+  - temporal_encoders: exchanger
+  - _self_
+
+task: null
+model:
+  name: base_model
+  input_channels: 10
+  output_dims: 128
+  num_classes: 19
+  use_spatial_encoder: False

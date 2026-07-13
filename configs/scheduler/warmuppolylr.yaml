@@ -1,0 +1,7 @@
+_target_: exchangerexpert.utils.lr_scheduler.WarmupPolyLR
+
+power: 0.9
+warmup_factor: 0.001
+warmup_iters_ratio: 0.1
+lr_factor: 0.1
+lr_step: [0.7, 0.9]

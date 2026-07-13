@@ -1,0 +1,10 @@
+_target_: exchangerexpert.models.segmentor.Segmentor
+defaults:
+  - positional_encoding: temporal
+  - temporal_encoder: exchanger_expert
+  - spatial_encoder: unet
+  - _self_
+
+cls_in_dim: 64 # output channels from spatial encoder
+num_classes: ${dataset.num_classes}
+

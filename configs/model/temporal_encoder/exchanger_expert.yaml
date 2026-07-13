@@ -1,0 +1,17 @@
+_target_: exchangerexpert.models.temporal_encoders.exchanger_expert.ExchangerExpert
+
+# Required parameters
+in_channels: ${dataset.channels}
+pe_dim: 128
+embed_dims: [128, 128]
+num_token_list: [4, 4]
+num_expert_list: [2, 2]
+num_heads_list: [8, 8]
+drop_path_rate: 0.1
+
+drop: 0.1
+qkv_bias: False
+mlp_norm: "batchnorm"
+mlp_act: "gelu"
+untied_pos_encode: True
+mixer_channel_expansion: 4.0

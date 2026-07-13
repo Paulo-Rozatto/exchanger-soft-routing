@@ -1,0 +1,8 @@
+# cfg/scheduler/cosine_warmup.yaml
+_target_: transformers.optimization.get_cosine_schedule_with_warmup
+_partial_: true
+# warmup_iters_ratio: 0.1
+# lr_step: []
+
+# These will be overridden at instantiation time
+num_cycles: 0.5
